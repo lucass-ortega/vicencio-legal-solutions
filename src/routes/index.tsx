@@ -694,7 +694,7 @@ function Beneficios() {
         <div className="max-w-2xl">
           <p className="eyebrow text-accent">Por qué elegirme</p>
           <h2 className="mt-6 text-4xl leading-tight text-foreground lg:text-5xl">
-            Una forma distinta de ejercer la abogacía
+            Compromiso profesional y atención personalizada.
           </h2>
         </div>
         <div className="mt-16 grid gap-12 sm:grid-cols-2 lg:grid-cols-4">
