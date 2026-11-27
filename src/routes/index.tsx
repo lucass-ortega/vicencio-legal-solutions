@@ -256,7 +256,7 @@ function Hero() {
       <div className="flex items-center gap-5">
         <span className="h-px w-10 bg-accent/70" aria-hidden />
         <p className="text-xs tracking-[0.35em] text-accent uppercase">
-          Estudio jurídico · Buenos Aires
+          Estudio jurídico · José C. Paz · Buenos Aires
         </p>
       </div>
 
