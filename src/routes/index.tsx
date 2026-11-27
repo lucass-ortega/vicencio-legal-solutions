@@ -267,8 +267,10 @@ function Hero() {
       <div className="mt-12 h-px w-12 bg-accent/70 lg:mt-8" aria-hidden />
 
       <p className="mt-8 max-w-lg text-base leading-relaxed font-light text-primary-foreground/80 lg:mt-6 lg:text-primary-foreground/70">
-        Brindamos asesoramiento jurídico personalizado en derecho civil, laboral, familia y
-        patrimonial. Estrategia, claridad y comunicación directa.
+        Estudio jurídico en José C. Paz, especializado en asesoramiento legal en derecho de
+        familia, divorcios, derecho laboral, derecho civil y accidentes de tránsito. Brindamos
+        atención personalizada, estrategias jurídicas y acompañamiento profesional en cada etapa
+        del proceso.
       </p>
 
       <div className="mt-10 flex flex-col gap-4 sm:flex-row lg:mt-8">
