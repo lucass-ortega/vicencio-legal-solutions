@@ -382,8 +382,9 @@ function Servicios() {
             Servicios jurídicos modernos y precisos
           </h2>
           <p className="mx-auto mt-6 max-w-xl text-base leading-relaxed font-light text-muted-foreground">
-            Un enfoque integral en los conflictos más frecuentes, con foco en resultados concretos
-            y en la tranquilidad de quien consulta.
+            Brindamos asesoramiento jurídico en José C. Paz y zona oeste del Gran Buenos Aires,
+            abordando distintas situaciones legales con compromiso, análisis y atención
+            personalizada.
           </p>
         </div>
         <div className="mt-16 grid gap-7 sm:grid-cols-2 lg:grid-cols-3">
