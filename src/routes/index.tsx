@@ -379,7 +379,7 @@ function Servicios() {
         <div className="mx-auto max-w-2xl text-center">
           <p className="eyebrow text-accent">Áreas de práctica</p>
           <h2 className="mt-6 text-4xl leading-tight text-foreground lg:text-5xl">
-            Servicios jurídicos modernos y precisos
+            Servicios Jurídicos
           </h2>
           <p className="mx-auto mt-6 max-w-xl text-base leading-relaxed font-light text-muted-foreground">
             Brindamos asesoramiento jurídico en José C. Paz y zona oeste del Gran Buenos Aires,
