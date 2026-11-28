@@ -19,6 +19,7 @@ import {
   ArrowRight,
   ArrowUpRight,
   PenLine,
+  Sparkle,
 } from "lucide-react";
 
 import logo from "@/assets/logo-vicencio.png";
@@ -875,7 +876,16 @@ function Footer() {
             </a>
           </p>
           <p className="text-xs font-light text-primary-foreground/40">
-            José C. Paz, Buenos Aires, Argentina
+            Web por{" "}
+            <Sparkle
+              size={11}
+              strokeWidth={1.5}
+              aria-hidden
+              className="inline-block -translate-y-px text-primary-foreground/60"
+            />{" "}
+            <span className="font-semibold text-primary-foreground/70">
+              Lumina Design
+            </span>
           </p>
         </div>
       </div>
